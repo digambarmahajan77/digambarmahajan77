@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Digambar Mahajan
 
-<!--
-**digambarmahajan77/digambarmahajan77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Data Analyst | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+🎓 Final Year B.Tech Student in Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Passionate about Data Analytics, Business Intelligence, and Machine Learning
+
+🌱 Currently learning:
+- Python
+- SQL
+- Power BI
+- Machine Learning
+- Data Visualization
+
+🎯 Career Goal:
+To become a Data Analyst and build data-driven solutions that solve real business problems.
+
+---
